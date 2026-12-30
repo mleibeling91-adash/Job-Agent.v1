@@ -41,7 +41,7 @@ function App() {
     setCopied(false);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/analyze", {
+      const response = await fetch("https://job-agent-v1-z8zg.onrender.com/analyze", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -86,7 +86,7 @@ function App() {
 
     setCheckingAdmin(true);
     try {
-      const response = await fetch("http://127.0.0.1:8000/history", {
+      const response = await fetch("https://job-agent-v1-z8zg.onrender.com/history", {
         headers: {
           "X-Admin-Key": adminKey.trim(),
         },
